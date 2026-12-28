@@ -1,3 +1,3 @@
 # autoflip
 
-Encrypted update files. They are only useful to people who already have the program.
+Encrypted files. They can only be opened with an invitation.
